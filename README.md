@@ -146,7 +146,7 @@ cp llava_llama_infer.py llava_llama.py      # inference version, with generate()
 
 If you find this work useful, please cite:
 
-> Peiyang Xu\*, Xiaopei Zhu\*, Jun Zhu, and Xiaolin Hu. 2026. Beyond Language Priors: Diagnosing and Fixing Visual-Origin Hallucinations in Multimodal LLMs. In *Proceedings of the 34th ACM International Conference on Multimedia (MM '26)*. ACM, New York, NY, USA.
+> Peiyang Xu\*, Xiaopei Zhu\*, Jun Zhu, and Xiaolin Hu. 2026. Beyond Language Priors: Diagnosing and Fixing Visual-Origin Hallucinations in Multimodal LLMs. In *Proceedings of the 34th ACM International Conference on Multimedia (MM '26)*. 
 >
 > \* Equal contribution (co-first authors). † Corresponding author: Xiaolin Hu.
 
@@ -160,8 +160,6 @@ If you find this work useful, please cite:
   year      = {2026},
   publisher = {Association for Computing Machinery},
   address   = {New York, NY, USA},
-  note      = {Peiyang Xu and Xiaopei Zhu contributed equally to this work.
-               Corresponding author: Xiaolin Hu.}
 }
 
 
